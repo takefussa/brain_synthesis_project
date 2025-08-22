@@ -1,0 +1,29 @@
+# 仮想環境
+.venv/
+__pycache__/
+*.pyc
+
+# データ類（容量が大きく再配布できないもの）
+DATA_FOLDER/
+MASK_FOLDER/
+input_lists/
+
+# 学習成果物（必要なら外で共有）
+output/
+runs/
+figs/
+segmentation-guided-diffusion/ddim-*/
+
+# 一時ファイル・デバッグ画像
+debug_*.png
+
+# OS / エディタ用
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ロックファイル（環境は segdiff-lock.txt だけ残す）
+poetry.lock
+Pipfile.lock
